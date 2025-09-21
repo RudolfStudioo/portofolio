@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav">
+          <a href="#">Home</a>
+          <a href="#">Portofolio</a>
+          <a href="#">Skills</a>
+          <a href="#">Contact</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div class="wrapper-hero">
+          <div class="shape"></div>
+          <div class="area">
+            <h1>My Portofolio</h1>
+            <h2>Frontend Developer</h2>
+          </div>
+        </div>
+        <img src="Foto latar merah.jpg" alt="Profile" />
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <img src="Foto latar merah.jpg" alt="Profile" />
+        <h2>Rudolf Prasetia</h2>
+        <p class="descripsion">
+          Frontend developer pemula yang berfokus pada pembuatan website
+          interaktif menggunakan HTML, CSS, dan JavaScript. Sedang membangun
+          portofolio untuk keperluan freelance dan pengembangan karier.
+        </p>
+        <div class="social-links">
+          <a
+            href="https://github.com/RuuudolfStudio"
+            target="_blank"
+            class="github"
+            >GitHub</a
+          >
+          <a
+            href="https://www.instagram.com/its_elaiiine/"
+            target="_blank"
+            class="instagram"
+            >Instagram</a
+          >
+        </div>
+      </aside>
+      <div class="wrapper">
+        <div class="header">
+          <h2>My Portfolio | Certificate Learning</h2>
+        </div>
+
+        <!-- Switch -->
+        <div class="switch-container">
+          <label class="switch">
+            <input type="checkbox" id="modeSwitch" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Buttons Container -->
+        <div class="buttons" id="buttonsContainer"></div>
+      </div>
+    </main>
+
+    <!-- Modal Popup -->
+    <div class="modal" id="modal">
+      <div class="modal-content" id="modalContent">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <!-- Konten akan diisi JS -->
+      </div>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2025 Rudolf Prasetia. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/RuuudolfStudio" target="_blank">GitHub</a>
+          <a href="https://www.instagram.com/its_elaiiine/" target="_blank"
+            >Instagram</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="jawa.js"></script>
+  </body>
+</html>
